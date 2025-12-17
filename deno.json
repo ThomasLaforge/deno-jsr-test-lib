@@ -1,0 +1,9 @@
+{
+  "name": "@mcpaulo/fast-test",
+  "version": "0.1.0",
+  "exports": "./mod.ts",
+  "tasks": {
+    "demo": "deno run demo.ts"
+  },
+  "license": "MIT"
+}
